@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"unsafe"
 
-	"github.com/modern-go/reflect2"
+	"github.com/svc0a/reflect2"
 )
 
 // ValDecoder is an internal type registered to cache as needed.

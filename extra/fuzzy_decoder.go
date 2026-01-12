@@ -9,7 +9,7 @@ import (
 	"unsafe"
 
 	jsoniter "gitee.com/i2soft/json-iterator"
-	"github.com/modern-go/reflect2"
+	"github.com/svc0a/reflect2"
 )
 
 const maxUint = ^uint(0)

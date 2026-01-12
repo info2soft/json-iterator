@@ -5,7 +5,7 @@ import (
 	"unsafe"
 
 	jsoniter "gitee.com/i2soft/json-iterator"
-	"github.com/modern-go/reflect2"
+	"github.com/svc0a/reflect2"
 )
 
 // safeSet holds the value true if the ASCII character with the given array

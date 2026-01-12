@@ -8,7 +8,7 @@
   version = "1.0.0"
 
 [[projects]]
-  name = "github.com/modern-go/reflect2"
+  name = "github.com/svc0a/reflect2"
   packages = ["."]
   revision = "4b7aa43c6742a2c18fdef89dd197aaae7dac7ccd"
   version = "1.0.1"

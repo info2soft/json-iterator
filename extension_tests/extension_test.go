@@ -7,8 +7,8 @@ import (
 	"unsafe"
 
 	jsoniter "gitee.com/i2soft/json-iterator"
-	"github.com/modern-go/reflect2"
 	"github.com/stretchr/testify/require"
+	"github.com/svc0a/reflect2"
 )
 
 type TestObject1 struct {
