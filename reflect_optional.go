@@ -3,7 +3,7 @@ package jsoniter
 import (
 	"unsafe"
 
-	"github.com/svc0a/reflect2"
+	"github.com/info2soft/reflect2"
 )
 
 func decoderOfOptional(ctx *ctx, typ reflect2.Type) ValDecoder {

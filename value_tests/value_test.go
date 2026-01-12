@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"testing"
 
-	jsoniter "gitee.com/i2soft/json-iterator"
+	jsoniter "github.com/info2soft/reflect2"
+	"github.com/info2soft/reflect2"
 	"github.com/stretchr/testify/require"
-	"github.com/svc0a/reflect2"
 )
 
 type unmarshalCase struct {

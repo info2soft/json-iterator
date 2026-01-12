@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"unsafe"
 
-	"github.com/svc0a/reflect2"
+	"github.com/info2soft/reflect2"
 )
 
 // ValDecoder is an internal type registered to cache as needed.

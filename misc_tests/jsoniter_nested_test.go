@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	jsoniter "gitee.com/i2soft/json-iterator"
+	jsoniter "github.com/info2soft/reflect2"
 )
 
 type Level1 struct {

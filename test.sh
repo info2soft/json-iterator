@@ -4,7 +4,7 @@ set -e
 echo "" > coverage.txt
 
 for d in $(go list ./... | grep -v vendor); do
-    go test -coverprofile=profile.out -coverpkg=gitee.com/i2soft/json-iterator $d
+    go test -coverprofile=profile.out -coverpkg=github.com/info2soft/reflect2 $d
     if [ -f profile.out ]; then
         cat profile.out >> coverage.txt
         rm profile.out

@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"unsafe"
 
-	"github.com/svc0a/reflect2"
+	"github.com/info2soft/reflect2"
 )
 
 const ptrSize = 32 << uintptr(^uintptr(0)>>63)

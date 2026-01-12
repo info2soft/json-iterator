@@ -7,7 +7,7 @@ import (
 	"sync"
 	"unsafe"
 
-	"github.com/svc0a/reflect2"
+	"github.com/info2soft/reflect2"
 )
 
 // Config customize how the API should behave.

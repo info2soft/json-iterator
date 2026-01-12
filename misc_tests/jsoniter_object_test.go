@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	jsoniter "gitee.com/i2soft/json-iterator"
+	jsoniter "github.com/info2soft/reflect2"
 	"github.com/stretchr/testify/require"
 )
 

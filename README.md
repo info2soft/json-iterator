@@ -1,8 +1,8 @@
-[![Sourcegraph](https://sourcegraph.com/gitee.com/i2soft/json-iterator/-/badge.svg)](https://sourcegraph.com/gitee.com/i2soft/json-iterator?badge)
-[![GoDoc](http://img.shields.io/badge/go-documentation-blue.svg?style=flat-square)](https://pkg.go.dev/gitee.com/i2soft/json-iterator)
+[![Sourcegraph](https://sourcegraph.com/github.com/info2soft/reflect2/-/badge.svg)](https://sourcegraph.com/github.com/info2soft/reflect2?badge)
+[![GoDoc](http://img.shields.io/badge/go-documentation-blue.svg?style=flat-square)](https://pkg.go.dev/github.com/info2soft/reflect2)
 [![Build Status](https://travis-ci.org/json-iterator/go.svg?branch=master)](https://travis-ci.org/json-iterator/go)
 [![codecov](https://codecov.io/gh/json-iterator/go/branch/master/graph/badge.svg)](https://codecov.io/gh/json-iterator/go)
-[![rcard](https://goreportcard.com/badge/gitee.com/i2soft/json-iterator)](https://goreportcard.com/report/gitee.com/i2soft/json-iterator)
+[![rcard](https://goreportcard.com/badge/github.com/info2soft/reflect2)](https://goreportcard.com/report/github.com/info2soft/reflect2)
 [![License](http://img.shields.io/badge/license-mit-blue.svg?style=flat-square)](https://raw.githubusercontent.com/json-iterator/go/master/LICENSE)
 [![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/json-iterator/Lobby)
 
@@ -12,7 +12,7 @@ A high-performance 100% compatible drop-in replacement of "encoding/json"
 
 ![benchmark](http://jsoniter.com/benchmarks/go-benchmark.png)
 
-Source code: https://gitee.com/i2soft/json-iterator-benchmark/blob/master/src/gitee.com/i2soft/json-iterator-benchmark/benchmark_medium_payload_test.go
+Source code: https://github.com/info2soft/reflect2-benchmark/blob/master/src/github.com/info2soft/reflect2-benchmark/benchmark_medium_payload_test.go
 
 Raw Result (easyjson requires static code generation)
 
@@ -42,7 +42,7 @@ json.Marshal(&data)
 with
 
 ```go
-import jsoniter "gitee.com/i2soft/json-iterator"
+import jsoniter "github.com/info2soft/reflect2"
 
 var json = jsoniter.ConfigCompatibleWithStandardLibrary
 json.Marshal(&data)
@@ -58,7 +58,7 @@ json.Unmarshal(input, &data)
 with
 
 ```go
-import jsoniter "gitee.com/i2soft/json-iterator"
+import jsoniter "github.com/info2soft/reflect2"
 
 var json = jsoniter.ConfigCompatibleWithStandardLibrary
 json.Unmarshal(input, &data)
@@ -69,7 +69,7 @@ json.Unmarshal(input, &data)
 # How to get
 
 ```
-go get gitee.com/i2soft/json-iterator
+go get github.com/info2soft/reflect2
 ```
 
 # Contribution Welcomed !

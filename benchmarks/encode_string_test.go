@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"testing"
 
-	jsoniter "gitee.com/i2soft/json-iterator"
+	jsoniter "github.com/info2soft/reflect2"
 )
 
 func Benchmark_encode_string_with_SetEscapeHTML(b *testing.B) {

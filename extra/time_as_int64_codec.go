@@ -4,7 +4,7 @@ import (
 	"time"
 	"unsafe"
 
-	jsoniter "gitee.com/i2soft/json-iterator"
+	jsoniter "github.com/info2soft/reflect2"
 )
 
 // RegisterTimeAsInt64Codec encode/decode time since number of unit since epoch. the precision is the unit.

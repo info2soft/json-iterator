@@ -6,7 +6,7 @@ import (
 	"os"
 	"testing"
 
-	jsoniter "gitee.com/i2soft/json-iterator"
+	jsoniter "github.com/info2soft/reflect2"
 )
 
 //func Test_large_file(t *testing.T) {

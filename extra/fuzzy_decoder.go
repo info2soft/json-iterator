@@ -8,8 +8,8 @@ import (
 	"strings"
 	"unsafe"
 
-	jsoniter "gitee.com/i2soft/json-iterator"
-	"github.com/svc0a/reflect2"
+	jsoniter "github.com/info2soft/reflect2"
+	"github.com/info2soft/reflect2"
 )
 
 const maxUint = ^uint(0)

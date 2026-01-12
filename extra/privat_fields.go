@@ -4,7 +4,7 @@ import (
 	"strings"
 	"unicode"
 
-	jsoniter "gitee.com/i2soft/json-iterator"
+	jsoniter "github.com/info2soft/reflect2"
 )
 
 // SupportPrivateFields include private fields when encoding/decoding

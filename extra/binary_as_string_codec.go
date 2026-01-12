@@ -4,8 +4,8 @@ import (
 	"unicode/utf8"
 	"unsafe"
 
-	jsoniter "gitee.com/i2soft/json-iterator"
-	"github.com/svc0a/reflect2"
+	jsoniter "github.com/info2soft/reflect2"
+	"github.com/info2soft/reflect2"
 )
 
 // safeSet holds the value true if the ASCII character with the given array

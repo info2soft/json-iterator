@@ -22,5 +22,5 @@
 ignored = ["github.com/davecgh/go-spew*","github.com/google/gofuzz*","github.com/stretchr/testify*"]
 
 [[constraint]]
-  name = "github.com/svc0a/reflect2"
+  name = "github.com/info2soft/reflect2"
   version = "1.0.1"

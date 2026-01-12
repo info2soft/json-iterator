@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	jsoniter "gitee.com/i2soft/json-iterator"
+	jsoniter "github.com/info2soft/reflect2"
 	"github.com/davecgh/go-spew/spew"
 	fuzz "github.com/google/gofuzz"
 )
