@@ -2,10 +2,11 @@ package test
 
 import (
 	"encoding/json"
-	"github.com/json-iterator/go"
 	"io/ioutil"
 	"os"
 	"testing"
+
+	jsoniter "gitee.com/i2soft/json-iterator"
 )
 
 //func Test_large_file(t *testing.T) {

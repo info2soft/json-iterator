@@ -3,10 +3,11 @@ package test
 import (
 	"bytes"
 	"encoding/json"
-	"github.com/json-iterator/go"
-	"github.com/stretchr/testify/require"
 	"io/ioutil"
 	"testing"
+
+	jsoniter "gitee.com/i2soft/json-iterator"
+	"github.com/stretchr/testify/require"
 )
 
 func Test_disallowUnknownFields(t *testing.T) {

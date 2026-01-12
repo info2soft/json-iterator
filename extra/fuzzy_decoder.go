@@ -8,7 +8,7 @@ import (
 	"strings"
 	"unsafe"
 
-	"github.com/json-iterator/go"
+	jsoniter "gitee.com/i2soft/json-iterator"
 	"github.com/modern-go/reflect2"
 )
 

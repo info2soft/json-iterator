@@ -3,10 +3,11 @@ package test
 import (
 	"bytes"
 	"fmt"
-	"github.com/json-iterator/go"
-	"github.com/stretchr/testify/require"
 	"strconv"
 	"testing"
+
+	jsoniter "gitee.com/i2soft/json-iterator"
+	"github.com/stretchr/testify/require"
 )
 
 func init() {

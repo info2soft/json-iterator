@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	jsoniter "github.com/json-iterator/go"
+	jsoniter "gitee.com/i2soft/json-iterator"
 	"github.com/stretchr/testify/require"
 )
 

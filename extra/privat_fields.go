@@ -1,9 +1,10 @@
 package extra
 
 import (
-	"github.com/json-iterator/go"
 	"strings"
 	"unicode"
+
+	jsoniter "gitee.com/i2soft/json-iterator"
 )
 
 // SupportPrivateFields include private fields when encoding/decoding

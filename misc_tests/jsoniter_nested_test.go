@@ -2,10 +2,11 @@ package misc_tests
 
 import (
 	"encoding/json"
-	"github.com/json-iterator/go"
 	"reflect"
 	"strings"
 	"testing"
+
+	jsoniter "gitee.com/i2soft/json-iterator"
 )
 
 type Level1 struct {

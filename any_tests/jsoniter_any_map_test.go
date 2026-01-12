@@ -1,9 +1,10 @@
 package any_tests
 
 import (
-	"github.com/json-iterator/go"
-	"github.com/stretchr/testify/require"
 	"testing"
+
+	jsoniter "gitee.com/i2soft/json-iterator"
+	"github.com/stretchr/testify/require"
 )
 
 func Test_wrap_map(t *testing.T) {
